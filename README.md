@@ -1,113 +1,100 @@
-# CockpitTools
+# NFSU2 Cockpit Studio 2.1.2
 
-A Blender add-on for building car interiors for the **Cockpit** mod of the Black Box *Need for Speed* games, by
-FRS Mods.
+**Design your own car interior for Need for Speed Underground 2 and drive it in the game.**
 
-You model the interior in Blender, tell the add-on what each part is (steering wheel, needles, mirrors, gear
-lever...) and click **Export to U2**. The add-on writes the files the mod loads, can install them into the game,
-start the game straight into the street to test them, and zip them for release.
+Cockpit Studio is a free Windows program for the NFSU2 Cockpit Mod by FRS. You build the cabin in 3D, test it with one click and send it straight to your game. No modelling experience is needed.
 
-| File | What it holds |
-| --- | --- |
-| `COCKPIT_<CAR>.BIN` | the interior's models and textures |
-| `COCKPIT_<CAR>.ini` | the rig: driver's eye, steering wheel, needles, mirrors, screens, accessory mounts |
-| `COCKPIT_<CAR>.glass` | where the rain falls on each window and the wipers sweep it (made from the glass) |
-| `COCKPIT_<CAR>_KNOB.BIN` | the gear lever, when it is skinned to two bones (optional) |
+Languages: English, Turkish, German, Russian, French, Spanish.
 
-It also exports **accessories** the players buy in the game's shop and fit on any car: head units, hanging
-ornaments, gauges, steering wheels, seats (`<ID>.BIN` / `<ID>.ini`, see [Accessories](docs/accessories.md)).
+## What it can do
 
-## Game compatibility
+- **Start from a real cockpit.** The studio reads the 25 interiors of FRS's Cockpit Mod from your game and lets you build on them. Cars without one get the closest match, sized to fit.
+- **Fill the cabin.** Radios, gauges, seats, steering wheels, gear levers, handbrakes, pedals, floor mats, nitrous parts and ornaments.
+- **Place parts easily.** Parts slide over the surface, take its shape, or turn with the steering wheel.
+- **Working gauges.** Revs, speed, turbo pressure, water temperature, fuel and nitrous show the game's values.
+- **Light it up.** Neon, LED strips and cabin lights that also work in the game.
+- **Bring your own models.** OBJ, FBX, glTF, DAE, 3DS, STL, PLY, KN5 and Blender files.
+- **Quick test.** One click and you are driving in your new interior.
 
-| Game | Executable | CockpitTools |
-| --- | --- | --- |
-| Need for Speed: Underground 2 | SPEED2.EXE v1.2 (PC) | **supported**: export, install, quick test, release zip |
-| Need for Speed: Underground | speed.exe v1.4 | not yet |
-| Need for Speed: Most Wanted | speed.exe v1.3 | not yet |
-| Need for Speed: Carbon | NFSC.exe v1.4 | not yet |
-| Need for Speed: ProStreet | nfs.exe v1.1 | not yet |
+## The story so far
 
-The Cockpit mod itself runs in more of these games; CockpitTools exports for **Underground 2** only for now. The
-other games will follow.
+### 1.0: The beginning
+- Cockpits for 31 cars, sent straight into the game
+- A game view, so you can sit in the car and edit from there
+- Drag and drop, OBJ import and a live link with Blender
+- Any model from the game can hang from the mirror
 
-## Download
+### 1.1: Easier to work with
+- Repaired move arrows and dragging
+- More steering wheels, nitrous buttons, radios and ornaments
+- "My store" keeps parts and whole cockpits for other cars
+- Car colours and themes
 
-Everything is in one release: the add-on and the example car. Get it from the
-[Releases page](https://github.com/chrystianfarias/CockpitTools/releases/latest):
+### 1.2: A simpler screen
+- Everything sorted under "Add" and "In the car"
+- Click a round icon in the car to see what fits there
+- Bendable neon and LED strips
+- Roll bars, a cage and new seats
+- The black and orange theme
 
-| Asset | Contents |
-| --- | --- |
-| `CockpitTools-U2-<version>.zip` | **the add-on and the example**, with a README: start here |
-| `cockpittools-addon-<version>.zip` | the add-on alone (install it in Blender as it is: do not extract it) |
-| `cockpittools-example-rx7-<version>.zip` | the example alone: the mod's Mazda RX-7 interior, with its textures |
-| `cockpittools-example-accessories-<version>.zip` | the accessory examples alone: one per category (head units, hanging ornament, gauge pod, gauge, steering wheel, seats, NOS button) |
+### 1.3: Closer to the game
+- A garage that looks like the game's main menu
+- Better looking cars with real reflections
+- Automatic designs, also for many cars at once
+- Bend, pull, tilt and twist any part
+- Driver settings for the hands, feet, gears and view
+- Automatic problem fixing, crash recovery and earlier versions you can put back
+
+### 2.0: The big update
+- The Cockpit Mod's own interiors as the starting point for every car
+- Quick test at the airport or eight other places
+- 54 radios and new things for the dashboard
+- Cabin lights that work in the game
+- An optional smoking driver
+- Many more 3D file formats
+- Spanish
+
+### 2.1: Everything finds its place
+- Parts hold on to the surface or the steering wheel
+- 177 new pieces of equipment
+- Gear levers, handbrakes, pedals and mats place themselves in every car
+- Works together with Sunshine and Camera Tools
+
+### 2.1.1
+- The smoking driver is only seen and heard from the cockpit
+
+### 2.1.2
+- Fixed: after a quick test, the game kept starting in test mode
+- Fixed: backups and updates could not replace existing files
+
+## Installation
+
+1. Install the **NFSU2 Cockpit Mod by FRS** in your game.
+2. Download the program zip below and extract it. Keep the `data` folder next to `CockpitStudio.exe`.
+3. Run `CockpitStudio.exe` and confirm your game folder (the one with `SPEED2.EXE`).
+4. Pick a car, design its interior and press **Send to the game**.
+
+**Updating from an older version?** Close the game and open the new studio once. It repairs the test mode problem by itself.
 
 ## Requirements
 
-- Blender **4.2 or newer** (tested with 5.2).
-- To see your interior in the game: NFS Underground 2 with the **Cockpit mod 0.2.2** or newer installed
-  (`scripts\Cockpit.asi` and an ASI loader). The quick test needs a Cockpit build that supports it; the add-on's **Status** panel tells.
+- Windows, 64-bit
+- Need for Speed Underground 2 for PC (`SPEED2.EXE` 1.2 for the quick test)
+- NFSU2 Cockpit Mod by FRS
 
-## Quick start
-
-1. Extract `CockpitTools-U2-<version>.zip`.
-2. In Blender: **Edit > Preferences > Add-ons**, the menu at the top right, **Install from Disk...**, pick
-   `cockpittools-addon.zip`. Make sure *CockpitTools (NFS Underground 2)* is ticked.
-3. In the 3D view press **N** and open the **Cockpit** tab. In the **Car** panel pick your NFSU2 folder (the one
-   with `SPEED2.EXE`).
-4. Open `Example\EXAMPLE_RX7.blend` (keep its `textures` folder beside it).
-5. Click the parts and look at their **Role** in the *Selected object* panel.
-6. Click **Quick test in game**: NFSU2 starts in the street with this interior on your car and the hood camera.
-   Close the game when you are done; everything is put back as it was.
-
-Then read the [Modeling guide](docs/modeling-guide.md) and make your own.
-
-## Documentation
-
-- [Installation](docs/installation.md) - the add-on, the example, the game folder, the Status panel
-- [Modeling guide](docs/modeling-guide.md) - car space, the driver's eye, every part's naming and settings,
-  materials and textures, the game's limits
-- [Add-on reference](docs/addon-reference.md) - every panel and button
-- [Accessories](docs/accessories.md) - head units, hanging ornaments, gauges, steering wheels... for every car
-- [Testing and publishing](docs/testing-and-publishing.md) - export, quick test in the game, the release zip
-- [Troubleshooting](docs/troubleshooting.md)
-
-## How it works, in one paragraph
-
-The mod's exporter recognises parts by their **object names** (`STEERING_WHEEL`, `POINTER_RPM`, `MIRROR_LEFT`...)
-and a few **custom properties** (`u2_gauge_max`, `u2_steering_lock_deg`...). The add-on sets those for you: picking
-a role renames the object and gives it its properties, and each material's *kind* becomes the game's light
-material and flags at export time, its image converted to a DXT texture. So a `.blend` made with the add-on is a
-normal Blender file; you can also name things by hand and the add-on will recognise them.
-
-## Support
-
-If CockpitTools or the Cockpit mod is useful to you, a donation helps keep them going:
-
-**International**
-
-- Buy Me a Coffee: https://buymeacoffee.com/chrystianfarias
-- PayPal: https://www.paypal.com/donate/?hosted_button_id=HGV7CJB2DV6EU
-
-**Brasil (PIX)**
-
-- Chave: `adee83c3-dd6d-47a2-ba7a-f5e7a234a78f`
-- Nome: Chrystian Farias
+No files from Need for Speed Underground 2 are included. Menu icons and car logos are read from your own copy of the game.
 
 ## Credits
 
-- **CockpitTools** and the **Cockpit** mod by FRS Mods (Chrystian Farias).
-- The example's **Mazda RX-7 interior** comes from *Juiced 2: Hot Import Nights* (Juice Games / THQ).
-- The accessory examples are the Cockpit mod's own: its head units and gauge pod (original designs), its air freshener,
-  and its gauge, steering wheel, seats and NOS button, made from *Midnight Club: Los Angeles* (Rockstar San Diego).
-- The quick test boots the game with [FRSFastTest](https://github.com/chrystianfarias/FRSFastTest), downloaded from
-  its own releases.
-- [Blender](https://www.blender.org) by the Blender Foundation.
-- *Need for Speed* is a trademark of Electronic Arts; this project is not affiliated with or endorsed by Electronic
-  Arts.
+Made by **parodydream**.
 
-## License
+Based on CockpitTools by Chrystian Farias
+https://github.com/chrystianfarias/CockpitTools
 
-Free to use, study, modify and redistribute, with credit to Chrystian Farias and a link back to this repository; it
-may not be sold, in whole or in part. Interiors you make with CockpitTools are yours. See [LICENSE](LICENSE) for the
-full terms.
+Free to use and share. **It may not be sold.** Please keep these credits when you share it.
+
+- NFSU2 Cockpit Mod, its 25 interiors and FRSFastTest: FRS Mods. The mod's own README lists the sources of the interiors.
+- Ultimate ASI Loader: ThirteenAG (MIT)
+- Some accessories: Khronos glTF Sample Assets (CC0 1.0)
+
+This is a fan project. It is not affiliated with or endorsed by Electronic Arts or Chrystian Farias.
